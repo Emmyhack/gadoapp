@@ -1,0 +1,105 @@
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Production builds
+/build
+/dist
+*.tgz
+*.tar.gz
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory used by tools like istanbul
+coverage/
+*.lcov
+
+# nyc test coverage
+.nyc_output
+
+# Grunt intermediate storage
+.grunt
+
+# Bower dependency directory
+bower_components
+
+# Node.js temporary folders
+.tmp
+.temp
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# React Native specific
+*.log
+/android/app/build/
+/ios/build/
+/ios/Pods/
+*.xcworkspace
+*.xcuserdata
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
+
+# Expo
+.expo/
+.expo-shared/
+
+# Bundle files
+*.jsbundle
+bundle.js
+
+# Metro
+.metro-health-check*
+
+# Flipper
+Flipper-public-certificate.pem
+
+# Typescript
+*.tsbuildinfo
+
+# Solana/Anchor
+.anchor/
+target/
+Anchor.toml.bak
+
+# Keys and secrets
+*.json.bak
+*-keypair.json
+*.pem
+
+# Temporary files
+*.tmp
+*.temp
+convert-js-to-ts.ps1
